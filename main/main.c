@@ -31,7 +31,6 @@
 #include "tinyusb.h"
 #include "tusb_cdc_acm.h"
 #endif
-#include "cJSON.h"
 
 #include "lwip/err.h"
 #include "lwip/sys.h"
